@@ -1,11 +1,20 @@
-# POP Raylib starter
+# Snake Game (C + Raylib)
 
-Simple starter application for POP C assignment.
+A simple **Snake Game** implemented in C using the [Raylib](https://www.raylib.com/) graphics library.  
+This project was developed as part of the *Principles of Programming* module coursework.
 
+---
 
-# Building
+## 🎮 Features
+- Classic snake movement and growth mechanics  
+- Collision detection (walls + self)  
+- Lightweight graphics rendered via Raylib  
 
-To build run the command:
+---
+
+## 🛠️ Building
+
+To build the project, run:
 
 ```bash
 /opt/pop/bin/build-wasm.sh src/main.c
